@@ -1,0 +1,10 @@
+## Interface: 120000
+## Title: Ready for Battle
+## Notes: Context-based talent & gear selection popup (no auto swaps).
+## Author: SolSphere
+## Version: 0.1.0
+## SavedVariables: ReadyForBattleDB
+
+core.lua
+ui_popup.lua
+options.lua
