@@ -2,7 +2,7 @@
 ## Title: Ready for Battle
 ## Notes: Context-based talent & gear selection popup (no auto swaps).
 ## Author: SolSphere
-## Version: 0.1.0
+## Version: 0.1.2
 ## SavedVariables: ReadyForBattleDB
 
 core.lua
